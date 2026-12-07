@@ -1,0 +1,11 @@
+item,valor,esperado
+criptografia_wifi,WPA2,WPA2 ou WPA3
+senha_admin,alterada,alterada
+wps,ativado,desativado
+upnp,ativado,desativado
+administracao_remota,desativada,desativada
+rede_convidados,separada,separada
+firmware,atualizado,atualizado
+canal_5ghz,44,36 ou 44
+ssid_broadcast,ativado,ativado
+senha_wifi,forte,forte
